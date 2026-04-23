@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="六一的技术博客，分享前端开发和AI Agent相关的技术文章">
+    <meta name="keywords" content="前端开发, AI Agent, 转型, 技术博客">
+    <title>博客 - 六一的前端开发转型AI Agent之路</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 页面加载动画 */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .loader-circle {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div class="loader-circle"></div>
+    </div>
+    <header>
+        <nav>
+            <div class="logo">六一的技术之路</div>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="blog.html">博客</a></li>
+                <li><a href="projects.html">项目</a></li>
+                <li><a href="contact.html">联系</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="blog">
+            <div class="container">
+                <div class="section-title">
+                    <h2>博客文章</h2>
+                    <p>分享前端开发和AI Agent相关的技术文章和实践经验</p>
+                </div>
+                <div class="blog-posts">
+                    <div class="blog-post">
+                        <h3>前端开发的未来：AI Agent的角色</h3>
+                        <div class="date">2026-04-20</div>
+                        <p>随着AI技术的快速发展，前端开发领域也在发生深刻的变化。AI Agent正在成为前端开发的重要工具，它可以帮助开发者更高效地完成各种任务，从代码生成到UI设计，从测试到部署。本文将探讨AI Agent在前端开发中的应用场景和未来发展趋势。</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                    <div class="blog-post">
+                        <h3>从前端开发到AI Agent工程师：我的转型心得</h3>
+                        <div class="date">2026-04-15</div>
+                        <p>作为一名前端开发者，我是如何转型为AI Agent工程师的？在这个过程中，我遇到了哪些挑战，又收获了哪些成长？本文将分享我的转型经历和心得体会，希望能对正在考虑转型的开发者有所帮助。</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                    <div class="blog-post">
+                        <h3>使用OpenAI API开发智能聊天机器人</h3>
+                        <div class="date">2026-04-10</div>
+                        <p>OpenAI API为开发者提供了强大的AI能力，本文将详细介绍如何使用OpenAI API开发一个智能聊天机器人，包括API的调用方式、参数设置、以及如何处理响应数据等。通过本文的学习，你将能够快速上手OpenAI API的使用。</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                    <div class="blog-post">
+                        <h3>前端性能优化的最佳实践</h3>
+                        <div class="date">2026-04-05</div>
+                        <p>前端性能优化是前端开发中的重要环节，它直接影响用户体验和网站的转化率。本文将介绍前端性能优化的最佳实践，包括代码分割、懒加载、缓存策略等，帮助你构建更快速、更高效的前端应用。</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                    <div class="blog-post">
+                        <h3>AI Agent在前端开发中的应用案例</h3>
+                        <div class="date">2026-03-30</div>
+                        <p>AI Agent在前端开发中有哪些具体的应用案例？本文将通过实际的项目案例，展示AI Agent如何帮助开发者提高开发效率、改善用户体验，以及如何解决前端开发中的各种问题。</p>
+                        <a href="#" class="read-more">阅读更多</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 六一的技术之路. 保留所有权利.</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="关于六一，记录从前端开发到AI Agent工程师的转型历程">
+    <meta name="keywords" content="前端开发, AI Agent, 转型, 技术博客">
+    <title>关于 - 六一的前端开发转型AI Agent之路</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 页面加载动画 */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .loader-circle {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div class="loader-circle"></div>
+    </div>
+    <header>
+        <nav>
+            <div class="logo">六一的技术之路</div>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="blog.html">博客</a></li>
+                <li><a href="projects.html">项目</a></li>
+                <li><a href="contact.html">联系</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>关于我</h2>
+                    <p>记录从前端开发到AI Agent工程师的转型历程</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-section">
+                        <h3>个人背景</h3>
+                        <p>大家好，我是六一，一名前端开发工程师，拥有多年的前端开发经验。我熟悉React、Vue等主流前端框架，擅长构建响应式、高性能的Web应用。</p>
+                        <p>近年来，随着AI技术的快速发展，我开始关注AI Agent领域，并逐渐转型为AI Agent工程师。这个转型过程充满了挑战，但也带来了很多新的机遇和成长。</p>
+                    </div>
+                    <div class="about-section">
+                        <h3>转型历程</h3>
+                        <p>我的转型之旅始于对AI技术的浓厚兴趣。最初，我只是在工作中尝试使用一些AI工具来提高开发效率，比如使用ChatGPT来生成代码、解决问题等。</p>
+                        <p>随着对AI技术的深入了解，我开始学习机器学习、深度学习等相关知识，并尝试开发一些简单的AI应用。在这个过程中，我发现AI Agent技术具有巨大的潜力，可以为前端开发带来新的可能性。</p>
+                        <p>现在，我专注于AI Agent的开发和应用，希望通过我的经验和知识，帮助更多的前端开发者了解和应用AI技术。</p>
+                    </div>
+                    <div class="about-section">
+                        <h3>技能栈</h3>
+                        <ul>
+                            <li>前端技术：HTML5、CSS3、JavaScript、React、Vue、TypeScript</li>
+                            <li>AI技术：机器学习、深度学习、自然语言处理、OpenAI API</li>
+                            <li>其他技能：Node.js、Python、Git、Docker</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 六一的技术之路. 保留所有权利.</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

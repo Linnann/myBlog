@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="六一的前端开发转型AI Agent之路，记录从前端开发到AI Agent工程师的转型历程">
+    <meta name="keywords" content="前端开发, AI Agent, 转型, 技术博客">
+    <title>六一的前端开发转型AI Agent之路</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 页面加载动画 */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .loader-circle {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div class="loader-circle"></div>
+    </div>
+    <header>
+        <nav>
+            <div class="logo">六一的技术之路</div>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="blog.html">博客</a></li>
+                <li><a href="projects.html">项目</a></li>
+                <li><a href="contact.html">联系</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>六一的前端开发转型AI Agent之路</h1>
+                <p>记录从前端开发到AI Agent工程师的转型历程，分享技术学习和实践经验</p>
+                <a href="about.html" class="btn">了解更多</a>
+            </div>
+        </section>
+        
+        <section class="featured">
+            <div class="container">
+                <div class="section-title">
+                    <h2>精选内容</h2>
+                    <p>分享前端开发和AI Agent相关的技术文章和心得体会</p>
+                </div>
+                <div class="featured-items">
+                    <div class="featured-item">
+                        <h3>前端开发经验分享</h3>
+                        <p>多年前端开发经验总结，包括React、Vue等框架的实践技巧和性能优化方案</p>
+                        <a href="blog.html">阅读更多</a>
+                    </div>
+                    <div class="featured-item">
+                        <h3>AI Agent学习笔记</h3>
+                        <p>记录AI Agent技术的学习过程和实践经验，包括OpenAI API的使用和应用场景</p>
+                        <a href="blog.html">阅读更多</a>
+                    </div>
+                    <div class="featured-item">
+                        <h3>转型心得</h3>
+                        <p>分享从前端开发转型到AI Agent工程师的心得体会和职业发展建议</p>
+                        <a href="blog.html">阅读更多</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="projects-preview">
+            <div class="container">
+                <div class="section-title">
+                    <h2>最新项目</h2>
+                    <p>展示个人开发的前端和AI Agent相关项目</p>
+                </div>
+                <div class="project-items">
+                    <div class="project-item">
+                        <h3>AI聊天机器人</h3>
+                        <p>基于OpenAI API开发的智能聊天机器人，支持多轮对话和个性化回复</p>
+                        <a href="projects.html">查看详情</a>
+                    </div>
+                    <div class="project-item">
+                        <h3>前端组件库</h3>
+                        <p>个人开发的前端组件库，包含常用UI组件和响应式设计方案</p>
+                        <a href="projects.html">查看详情</a>
+                    </div>
+                    <div class="project-item">
+                        <h3>AI代码生成工具</h3>
+                        <p>基于AI技术的代码生成工具，帮助开发者提高编码效率</p>
+                        <a href="projects.html">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 六一的技术之路. 保留所有权利.</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

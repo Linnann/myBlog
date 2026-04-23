@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理后台</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1>管理后台</h1>
+            <div class="user-info">
+                <span>管理员</span>
+                <a href="login.html" class="logout-btn">退出</a>
+            </div>
+        </header>
+        
+        <nav class="admin-nav">
+            <ul>
+                <li><a href="#blog" class="nav-item active" data-tab="blog">博客管理</a></li>
+                <li><a href="#projects" class="nav-item" data-tab="projects">项目管理</a></li>
+                <li><a href="#about" class="nav-item" data-tab="about">关于管理</a></li>
+                <li><a href="#contact" class="nav-item" data-tab="contact">联系管理</a></li>
+            </ul>
+        </nav>
+        
+        <main class="admin-content">
+            <!-- 博客管理 -->
+            <div id="blog-tab" class="tab-content active">
+                <div class="tab-header">
+                    <h2>博客管理</h2>
+                    <button class="btn add-btn" id="addBlogBtn">添加博客</button>
+                </div>
+                <div class="blog-list" id="blogList">
+                    <!-- 博客列表将通过JavaScript动态生成 -->
+                </div>
+            </div>
+            
+            <!-- 项目管理 -->
+            <div id="projects-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>项目管理</h2>
+                    <button class="btn add-btn" id="addProjectBtn">添加项目</button>
+                </div>
+                <div class="project-list" id="projectList">
+                    <!-- 项目列表将通过JavaScript动态生成 -->
+                </div>
+            </div>
+            
+            <!-- 关于管理 -->
+            <div id="about-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>关于管理</h2>
+                </div>
+                <form id="aboutForm">
+                    <div class="form-group">
+                        <label for="aboutTitle">标题</label>
+                        <input type="text" id="aboutTitle" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="aboutDescription">描述</label>
+                        <textarea id="aboutDescription" name="description" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>内容 sections</label>
+                        <div id="sectionsContainer">
+                            <div class="section-item">
+                                <input type="text" class="section-title" placeholder="标题">
+                                <textarea class="section-content" placeholder="内容"></textarea>
+                                <button type="button" class="remove-section-btn">删除</button>
+                            </div>
+                        </div>
+                        <button type="button" class="btn add-section-btn" id="addSectionBtn">添加 section</button>
+                    </div>
+                    <div class="form-group">
+                        <label for="aboutSkills">技能</label>
+                        <textarea id="aboutSkills" name="skills" placeholder="每行一个技能"></textarea>
+                    </div>
+                    <button type="submit" class="btn">保存</button>
+                </form>
+            </div>
+            
+            <!-- 联系管理 -->
+            <div id="contact-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>联系管理</h2>
+                </div>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactTitle">标题</label>
+                        <input type="text" id="contactTitle" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactDescription">描述</label>
+                        <textarea id="contactDescription" name="description" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">邮箱</label>
+                        <input type="email" id="contactEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactGithub">GitHub</label>
+                        <input type="text" id="contactGithub" name="github">
+                    </div>
+                    <div class="form-group">
+                        <label for="contactLinkedin">LinkedIn</label>
+                        <input type="text" id="contactLinkedin" name="linkedin">
+                    </div>
+                    <button type="submit" class="btn">保存</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    
+    <!-- 博客编辑模态框 -->
+    <div id="blogModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>编辑博客</h3>
+            <form id="blogForm">
+                <input type="hidden" id="blogId">
+                <div class="form-group">
+                    <label for="blogTitle">标题</label>
+                    <input type="text" id="blogTitle" name="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="blogDescription">描述</label>
+                    <textarea id="blogDescription" name="description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="blogContent">内容</label>
+                    <textarea id="blogContent" name="content" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="blogDate">日期</label>
+                    <input type="date" id="blogDate" name="date">
+                </div>
+                <button type="submit" class="btn">保存</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- 项目编辑模态框 -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>编辑项目</h3>
+            <form id="projectForm">
+                <input type="hidden" id="projectId">
+                <div class="form-group">
+                    <label for="projectTitle">标题</label>
+                    <input type="text" id="projectTitle" name="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="projectDescription">描述</label>
+                    <textarea id="projectDescription" name="description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="projectLink">链接</label>
+                    <input type="text" id="projectLink" name="link">
+                </div>
+                <button type="submit" class="btn">保存</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="js/admin.js"></script>
+</body>
+</html>
